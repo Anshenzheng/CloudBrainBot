@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cloud-chatbot-backend
+
+# AI模型配置
+# 请在此处填写您的API密钥
+ai:
+  model:
+    # 选择使用的模型提供商: deepseek 或 openai
+    provider: deepseek
+    
+    # DeepSeek配置
+    # 请在此处填写您的DeepSeek API密钥
+    api-key: sk-747fe5b399a84ee2a216e5bbc20d5650
+    api-url: https://api.deepseek.com/v1/chat/completions
+    model: deepseek-chat
+    
+    # OpenAI配置（备用）
+    # 请在此处填写您的OpenAI API密钥
+    openai-api-key: 
+    openai-api-url: https://api.openai.com/v1/chat/completions
+    openai-model: gpt-3.5-turbo
+
+# 日志配置
+logging:
+  level:
+    com.cloudbot: DEBUG
+    org.springframework.web: INFO
