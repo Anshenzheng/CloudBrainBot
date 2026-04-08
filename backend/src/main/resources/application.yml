@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+deepseek:
+  api:
+    key: sk-aaa739e6d0b1479fb7700864242d2ffc
+    url: https://api.deepseek.com/v1/chat/completions
+    model: deepseek-chat
+    max-tokens: 2048
+    temperature: 0.7
+
+spring:
+  webflux:
+    base-path: /api
